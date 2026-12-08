@@ -1,0 +1,145 @@
+@media screen and (max-width: 480px) {
+    .cabecalho {
+        height: 25cm;
+    }
+    
+    .navbar ul {
+        display: none;
+    }
+
+    #Inicio {
+        top: 5rem;
+    }
+
+    #Inicio h1 {
+        font-size: 2.8rem;
+        text-align: left;
+        margin-left: 0;
+    }
+
+    #Inicio h2 {
+        margin-left: 0;
+        font-size: 2rem;
+    }
+
+    #Inicio p {
+        font-size: 1.25rem;
+        margin-left: 0;
+    }
+
+    #Inicio .inicio-button {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        width: fit-content;
+        margin: 0;
+    }
+
+    #Beneficios {
+        height: auto;
+    }
+
+    #Beneficios h2 {
+        font-size: 3rem;
+        text-align: center
+    }
+
+    #Beneficios .beneficios-texto {
+        font-size: 1.25rem;
+        padding: 1rem;
+    }
+
+    #Beneficios .beneficios-cards {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+    }
+
+    .card {
+        border-radius: 1rem;;
+    }
+
+    #Localizacao {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #Localizacao h2 {
+        font-size: 3rem;
+        text-align: center;
+        margin-top: 3rem;
+    }
+
+    #Localizacao  .localizacao-conteudo {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        text-align: center;
+    }
+
+    #Localizacao .conteudo-imagem img {
+        height: 10cm;
+    }
+
+    .conteudo p {
+        margin-left: 2rem;
+        text-align: left;
+    }
+
+    .conteudo h3 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .conteudo a {
+        display: grid;
+        margin-bottom: 1rem;
+        width: 50%;
+        margin-left: 5.25rem;
+        margin-bottom: 1.5rem
+
+    }
+
+    #Especialidades  {
+        height: auto;;
+    }
+
+    #Especialidades h2 {
+        font-size: 3rem;
+        margin-top: 3rem;
+        text-align: center;
+    }
+
+    #Especialidades .especialidades-texto {
+        font-size: 1.25rem;
+    }
+
+    #Especialidades .especialidades-cards {
+        display: grid;
+        grid-template-columns: 1fr
+    }
+
+    #Barbeiros {
+        height: 70cm;
+    }
+
+    #Barbeiros h2 {
+        font-size: 3rem;
+        text-align: center;
+        margin-top: 3rem;
+    }
+
+    #Barbeiros .barbeiros-texto {
+        font-size: 1.5rem;
+
+    }
+
+    #Barbeiros .barbeiros-cards {
+        grid-template-columns: 1fr;
+    }
+
+
+
+}
